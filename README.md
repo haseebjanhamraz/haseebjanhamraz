@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Haseeb!
+# Hi there 👋 I'm Haseeb Jan Hamraz!
 
 ### Full Stack Web Developer | JavaScript Engineer | WordPress Expert | Open Source Enthusiast
 
